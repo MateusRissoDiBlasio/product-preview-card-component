@@ -1,0 +1,165 @@
+*{
+    margin: 0;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100vw;
+    height: 100vh;
+    padding: 80px 0px;
+    justify-content: center;
+    background-color: hsl(30, 38%, 92%);
+}
+
+main{
+    width: 345px;
+    border-radius: 10px;
+    background-color: hsl(0, 0%, 100%);
+    img{
+        width: 345px;
+        height: 300px;
+        border-radius: 10px 10px 0 0;
+    }
+    
+    #desktop-size{
+        display: none;
+    }
+
+    .description{
+        width: 305px;
+        padding: 10px 0 25px 35px;
+
+        p{
+            font-family: "Montserrat", sans-serif;
+            color: hsl(228, 12%, 48%);
+            font-weight: 500;
+            padding: 10px 15px 0 0;
+            margin-top: 15px;
+            margin-bottom: 10px;
+            font-size: 14px;
+            line-height: 22px;
+        }
+
+        :first-child{
+            text-transform: uppercase;
+            font-size: 12px;
+            letter-spacing: 5px;
+            font-weight: 600;
+            margin-top: 10px;
+        }
+
+        h1{
+            font-family: "Fraunces", serif;
+            font-size: 30px;
+            color: hsl(212, 21%, 14%);
+        }
+    }
+
+    .priceTag{
+        display: flex;
+        align-items: center;
+        justify-items: center;
+        gap: 15px;
+
+        .offPrice{
+            font-size: 32px;
+            color: hsl(158, 36%, 37%);
+            font-weight: 700;
+            letter-spacing: 0px;
+        }
+
+        .regularPrice{
+            margin: 0;
+            text-decoration: line-through;
+        }
+    }
+    button{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 20px 0 10px 0;
+        width: 275px;
+        height: 46px;
+        border: none;
+        border-radius: 8px;
+        background-color: hsl(158, 36%, 37%);
+        color: hsl(30, 38%, 92%);
+        font-size: 14px;
+        font-family: "Montserrat", sans-serif;
+        font-weight: 600;  
+        gap: 10px;
+        cursor: pointer;
+    }
+        svg{
+            transform: translate(0,-5px);
+            fill: hsl(30, 38%, 92%);
+        } 
+    button:hover{
+            background-color:hsl(158, 42%, 18%);
+        }
+}
+
+footer{
+    align-content: center;
+    margin-top: 50px;
+    .attribution { 
+        font-size: 11px; text-align: center;
+        a { 
+            color: hsl(228, 45%, 44%);
+        }
+    }
+}
+
+@media (min-width: 768px){
+
+    body{
+        padding: 0;
+        justify-content: center;
+    }
+
+    main{
+        display: flex;
+        width: 600px;
+        height:450px;
+        #mobile-size{
+            display: none;
+        }
+        #desktop-size{
+            display: initial;
+            width: 300px;
+            height: 450px;
+            border-radius: 10px 0 0 10px;
+        }
+    
+        .description{
+            width: 230px;
+            padding: 10px 40px 25px 30px;
+            p{
+                margin-top: 10px;
+                margin-bottom: 15px;
+                padding-right: 0;
+                font-weight: 500;
+                opacity: 0.9;
+                line-height: 22.5px;
+            }
+    
+            h1{
+                font-size: 32px;
+                padding-right: 20px;
+                line-height: 35px;
+            }
+        }
+
+        .priceTag{
+            gap: 0px;
+        }
+        
+        button{
+            margin: 28px 0 10px 0;
+            width: 230px;
+            gap: 10px;
+        }
+    }
+}
