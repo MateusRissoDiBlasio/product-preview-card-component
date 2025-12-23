@@ -32,7 +32,7 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
+- Solution URL: [https://www.frontendmentor.io/solutions/responsive-product-card-page-using-css-xLAJG14Ny4](https://www.frontendmentor.io/solutions/responsive-product-card-page-using-css-xLAJG14Ny4)
 - Live Site URL: [https://mateusrissodiblasio.github.io/product-preview-card-component/](https://mateusrissodiblasio.github.io/product-preview-card-component/)
 
 ## My process
@@ -55,5 +55,5 @@ Looking forwards to lighten some difficulties on every step further this thrilli
 
 ## Author
 
-- Website - [https://github.com/MateusRissoDiBlasio](https://github.com/MateusRissoDiBlasio)
+- GitHub - [https://github.com/MateusRissoDiBlasio](https://github.com/MateusRissoDiBlasio)
 - Frontend Mentor - [@MateusRissoDiBlasio](https://www.frontendmentor.io/profile/MateusRissoDiBlasio)
